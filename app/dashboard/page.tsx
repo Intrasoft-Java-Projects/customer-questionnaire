@@ -56,12 +56,12 @@ export default function Login() {
             >
               View Submitted Questionnaire
             </button>
-            {/* <button
+            <button
               onClick={handleViewQuestions}
               className="w-full bg-green-500 text-white py-4 rounded-lg shadow-md hover:bg-green-600 focus:outline-none transform transition-all duration-300 ease-in-out hover:scale-105"
             >
               View Questions
-            </button> */}
+            </button>
           </div>
 
           {/* <button
